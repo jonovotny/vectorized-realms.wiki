@@ -17,15 +17,14 @@ This is a breakdown of the main region types we need to cover, with examples of 
 
 ### Ocean/Continental Shelf
 
-  Color gradient from light to darker blue with three plateaus based on distance, blue coastline.
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/010-ocean.PNG|Ocean example]] A color gradient from light to darker blue with two plateaus based on distance, blue coastline.
 
-  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/010-ocean.PNG|Ocean example]]
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/010-shelf-filter.svg|Ocean svg]] [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/010-paths.svg|Ocean raw shapes]]
 
 ### Plain Land
 
-  Minor color variation between two light brown tones with dark brown dots randomly placed in the area.
-
-  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/020-plains.PNG|Plains example]]
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/020-plains.PNG|Plains example]] Minor color variation between two light brown tones with dark brown dots randomly placed in the area.
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-plains-filter.svg|Plains svg]] [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-paths.svg|Ocean raw shapes]]
 
 ### Grassland
 
