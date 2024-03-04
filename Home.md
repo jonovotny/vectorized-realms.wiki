@@ -24,6 +24,7 @@ This is a breakdown of the main region types we need to cover, with examples of 
 ### Plain Land
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/020-plains.PNG|Plains example]] Minor color variation between two light brown tones with dark brown dots randomly placed in the area.
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-plains-filter.svg|Plains svg]] [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-paths.svg|Ocean raw shapes]]
 
 ### Grassland
