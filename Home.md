@@ -1,4 +1,4 @@
-# ![Vectorized Realms](images/vec-realms.svg)
+# [[images/vec-realms.svg|Vectorized Realms]]
 
 A hobby project to create a vector map of Faerun (possibly extended to Toril) during the D&D 3.5e (~1376 DR).
 My approach is to approximate the iconic drawing style of the [official 2001 map](http://web.archive.org/web/20160816135344/http://archive.wizards.com/dnd/images/wd_maps/FRposterLarge_150.jpg) using a combination of svg path generation scripts and filters and then apply them on an svg map, containing only the outlines of geographic regions.
@@ -19,79 +19,79 @@ This is a breakdown of the main region types we need to cover, with examples of 
 
   Color gradient from light to darker blue with three plateaus based on distance, blue coastline.
 
-  ![Ocean example](images/010-ocean.PNG)
+  [[images/010-ocean.PNG|Ocean example]]
 
 ### Plain Land
 
   Minor color variation between two light brown tones with dark brown dots randomly placed in the area.
 
-  ![Plains example](images/020-plains.PNG)
+  [[images/020-plains.PNG|Plains example]]
 
 ### Grassland
 
   Light green filter placed over plain land.
 
-  ![Grasslands example](images/030-grasslands.PNG)
+  [[images/030-grasslands.PNG|Grasslands example]]
 
 ### Forest/Jungle
 
   Brown winding outline followed by dark green band with many dot sprinkles. Filled with two varying light green tones and more sparse dots. (Jungle and forest use slightly different greens)
 
-  ![Forest example](images/040-forest.PNG)
+  [[images/040-forest.PNG|Forest example]]
 
-  ![Jungle example](images/050-jungle.PNG)
+  [[images/050-jungle.PNG|Jungle example]]
 
 ### Sandy/Rocky Desert
 
   Sharp color boundary, but very sparse outline reinforced by a narrow band of dots. Filled with dandom groups of dots of varying sizes. (Sandy/Rocky denoted by different yellow/brown tones)
 
-  ![Sandy desert example](images/060-desert-sandy.PNG)
+  [[images/060-desert-sandy.PNG|Sandy desert example]]
 
-  ![Rocky desert example](images/070-desert-rocky.PNG)
+  [[images/070-desert-rocky.PNG|Rocky desert example]]
 
 ### Barrens/Badlands
 
   Double outline with many breaks, otherwise similar to rocky desert with additional smalls hill markers.
 
-  ![Badlands example](images/080-badlands.PNG)
+  [[images/080-badlands.PNG|Badlands example]]
 
 ### Hill
 
   Round brown shapes with some shading to give a 3D impression, with radial lines along the flanks.
 
-  ![Hills example](images/090-hills.PNG)
+  [[images/090-hills.PNG|Hills example]]
 
 ### Cliff
 
   Narrow brown bands with a strong cliff line on one side and slightly distorted lines down the flank.
 
-  ![Cliff example](images/100-cliff.PNG)
+  [[images/100-cliff.PNG|Cliff example]]
 
 ### Marsh/Swamp
 
-  ![Marsh example](images/110-marsh.PNG)
+  [[images/110-marsh.PNG|Marsh example]]
 
-  ![Swamp example](images/120-swamp.PNG)
+  [[images/120-swamp.PNG|Swamp example]]
 
 ### Moor
 
-  ![Moor example](images/130-moor.PNG)
+  [[images/130-moor.PNG|Moor example]]
 
 ### Mountain/High Mountain/Volcano
 
   Brown area with a ridge line splitting it into two sides of shading. The darker side has continuous flank lines, while the brighter one has sparse short lines near the ridge and outlines.
   High mountains have white shading close to the ridge.
 
-  ![Low Mountains example](images/140-mountain-low.PNG)
+  [[images/140-mountain-low.PNG|Low Mountains example]]
 
-  ![High Mountains example](images/150-mountain-high.PNG)
+  [[images/150-mountain-high.PNG|High Mountains example]]
 
-  ![Volcano example](images/160-volcano.PNG)
+  [[images/160-volcano.PNG|Volcano example]]
 
 ### Glaciers/Ice
 
-  ![Glacier example](images/170-glacier.PNG)
+  [[images/170-glacier.PNG|Glacier example]]
 
 ### Rivers/Lakes
 
-  ![River example](images/190-river.PNG)
+  [[images/190-river.PNG|River example]]
