@@ -138,6 +138,7 @@ This is a breakdown of the main region types we need to cover, with examples of 
   * Brown area with a ridge line splitting it into two sides of shading. 
   * The darker side has continuous flank lines, while the brighter one has sparse short lines near the ridge and outlines.
   * High mountains have white shading close to the ridge.
+  * Forking mountain ridges will need to be handled as separate mountain areas. Depth ordering will be important.
   * Volcano craters can be created as round shapes with an inner color gradient and an attached cloud.
 
   Current Results (original png):
