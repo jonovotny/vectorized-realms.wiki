@@ -166,3 +166,6 @@ This is a breakdown of the main region types we need to cover, with examples of 
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/190-river.PNG|River example]]
 
+### Roads/Cities/Labels/Other Markers:
+  
+  These are relatively simple from a graphical perspective and overlays to the map, so we'll deal with this later.
