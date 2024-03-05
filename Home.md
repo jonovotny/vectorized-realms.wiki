@@ -132,8 +132,11 @@ This is a breakdown of the main region types we need to cover, with examples of 
 
 ### Mountain/High Mountain/Volcano
 
-  Brown area with a ridge line splitting it into two sides of shading. The darker side has continuous flank lines, while the brighter one has sparse short lines near the ridge and outlines.
-  High mountains have white shading close to the ridge.
+  Another set of complex styles that will require multiple layers
+  * Brown area with a ridge line splitting it into two sides of shading. 
+  * The darker side has continuous flank lines, while the brighter one has sparse short lines near the ridge and outlines.
+  * High mountains have white shading close to the ridge.
+  * Volcano craters can be created as round shapes with an inner color gradient and an attached cloud.
 
   Current Results (original png):
 
@@ -143,11 +146,18 @@ This is a breakdown of the main region types we need to cover, with examples of 
 
 ### Glaciers/Ice
 
+  Ice areas are uncommon, but might have a slight whit blue color variation. Glaciers work similar to cliffs.
+
   Current Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/170-glacier.PNG|Glacier example]]
 
 ### Rivers/Lakes
+
+  Rivers will be difficult to deal with for various reasons:
+  * Rivers and lakes intersect with other styles and will need to fit in with most of them (there is a light glow around them to increase contrast)
+  * The estuary area has to blend with the continents coastline, which probably requires the river geometry to extend into the ocean area, with clipping at the coast.
+  * Svg lines do not support varying widths in a single linesegment, so rivers either need to be modeled as shapes or shown as multiple line segments with decreasing width. 
 
   Current Results (original png):
 
