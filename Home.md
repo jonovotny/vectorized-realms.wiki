@@ -48,6 +48,8 @@ This is a breakdown of the main region types we need to cover, with examples of 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-plains-filter.svg|Plains svg]] 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/020-paths.svg|Ocean raw shapes]]
 
+  ⚠️ This looks better in Chrome/Inkscape. Firefox implements Gaussian blurring differently and would need tweaked filter settings for equivalent results.
+
 ### Grassland
 
   A color variation of plain lands:
