@@ -61,9 +61,6 @@ This is a breakdown of the main region types we need to cover, with examples of 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/030-grasslands-filter.svg|Grasslands svg]] 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/030-paths.svg|Grasslands raw shapes]]
 
-
-
-
 ### Forest/Jungle
 
   Jungles and forests use two different shades of green but otherwise have the same style features:
@@ -71,9 +68,12 @@ This is a breakdown of the main region types we need to cover, with examples of 
   * A brown/green inner border region tightly speckled with brown dots (can be created using methods similar to continental shelf (border) and plain lands (dots))
   * Green fill with varying green tones and dots with slightly higher density than plains.
 
-  Current Results (original png):
+  Current Forest Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/040-forest.PNG|Forest example]]
+
+  Current Jungle Results (original png):
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/050-jungle.PNG|Jungle example]]
 
 ### Sandy/Rocky Desert
