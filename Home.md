@@ -55,9 +55,14 @@ This is a breakdown of the main region types we need to cover, with examples of 
   A color variation of plain lands:
   * Semi-transparent and blurred area placed over plain land.
 
-  Current Results (original png):
+  Current Results (original png, svg approximation, svg input shapes/background):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/030-grasslands.PNG|Grasslands example]]
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/030-grasslands-filter.svg|Grasslands svg]] 
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/030-paths.svg|Grasslands raw shapes]]
+
+
+
 
 ### Forest/Jungle
 
