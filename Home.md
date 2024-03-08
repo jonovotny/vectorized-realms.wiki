@@ -71,6 +71,8 @@ This is a breakdown of the main region types we need to cover, with examples of 
   Current Forest Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/040-forest.PNG|Forest example]]
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/040-forest-filter.svg|Grasslands svg]] 
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/040-paths.svg|Grasslands raw shapes]]
 
   Current Jungle Results (original png):
 
