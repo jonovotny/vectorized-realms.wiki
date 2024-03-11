@@ -90,6 +90,7 @@ This is a breakdown of the main region types we need to cover, with examples of 
   Current Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/060-desert-sandy.PNG|Sandy desert example]]
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/070-desert-rocky.PNG|Rocky desert example]]
 
 ### Barrens/Badlands
@@ -130,6 +131,7 @@ This is a breakdown of the main region types we need to cover, with examples of 
   Current Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/110-marsh.PNG|Marsh example]]
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/120-swamp.PNG|Swamp example]]
 
 ### Moor
@@ -153,7 +155,9 @@ This is a breakdown of the main region types we need to cover, with examples of 
   Current Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/140-mountain-low.PNG|Low Mountains example]]
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/150-mountain-high.PNG|High Mountains example]]
+
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/160-volcano.PNG|Volcano example]]
 
 ### Glaciers/Ice
