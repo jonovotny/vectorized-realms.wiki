@@ -77,6 +77,8 @@ This is a breakdown of the main region types we need to cover, with examples of 
   Current Jungle Results (original png):
 
   [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/images/050-jungle.PNG|Jungle example]]
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/050-jungle-filter.svg|Jungle svg]] 
+  [[https://raw.githubusercontent.com/jonovotny/vectorized-realms/main/svg/050-paths.svg|Jungle raw shapes]]
 
 ### Sandy/Rocky Desert
 
